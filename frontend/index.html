@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Kiran — Payment Assistant</title>
+<link rel="stylesheet" href="/static/styles.css" />
+<script type="importmap">
+{
+  "imports": {
+    "three": "https://cdn.jsdelivr.net/npm/three@0.180.0/build/three.module.js",
+    "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.180.0/examples/jsm/",
+    "talkinghead": "https://cdn.jsdelivr.net/gh/met4citizen/TalkingHead@1.7/modules/talkinghead.mjs"
+  }
+}
+</script>
+</head>
+<body>
+<main class="phone">
+  <div class="phone-topbar">
+    <span id="clock">9:41</span>
+    <span>Vodafone IN · 4G · 82%</span>
+  </div>
+
+  <div class="avatar" id="avatar-2d">K</div>
+  <div class="avatar-3d" id="avatar-3d" hidden></div>
+  <video id="self-view" autoplay muted playsinline hidden></video>
+  <h1>Kiran</h1>
+  <p class="subtitle">ABC Finance · Payment Assistant</p>
+  <div class="badges">
+    <span class="badge">Call recorded</span>
+    <span class="badge" id="consent-badge">Consent pending</span>
+  </div>
+
+  <div class="wave" id="wave" aria-hidden="true">
+    <span></span><span></span><span></span><span></span><span></span>
+  </div>
+  <p class="state" id="call-state">Tap Start Call to begin</p>
+
+  <div class="caption" id="caption">Kiran will greet you here…</div>
+
+  <p class="meta" id="timer-latency">00:00 · Response latency —</p>
+
+  <div class="controls">
+    <button id="mute-btn" class="round-btn" title="Mute">🔇</button>
+    <button id="pause-btn" class="round-btn" title="Pause">⏸</button>
+    <button id="call-btn" class="round-btn call" title="Start call">📞</button>
+    <button id="video-btn" class="round-btn" title="Switch to video call">📹</button>
+  </div>
+
+  <label class="loan-picker">
+    Loan ID
+    <input id="loan-id" value="LN-48213" />
+  </label>
+</main>
+
+<script type="module" src="/static/avatar.js"></script>
+<script src="/static/app.js"></script>
+</body>
+</html>

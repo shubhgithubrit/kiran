@@ -1,0 +1,17 @@
+Frequently Asked Questions
+
+Q: Can I pay in two smaller installments instead of one EMI?
+A: Split payments are not supported through the automated assistant. A borrower who needs to split a
+payment should be escalated to a human collections officer.
+
+Q: Will a short extension affect my credit score?
+A: An extension of up to 7 days, approved within policy, is not reported to the credit bureau. Only
+accounts overdue by more than 30 days are reported.
+
+Q: How do I get a copy of my loan statement?
+A: Loan statements are sent to the registered mobile number via SMS within 24 hours of the request. The
+agent should raise a ticket of type "statement_request" for this.
+
+Q: What happens if I miss the new promise-to-pay date as well?
+A: A second missed promise-to-pay date requires the case to be escalated to a human collections officer;
+the automated assistant will not offer a further extension on its own.

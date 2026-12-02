@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Kiran — Escalation Console</title>
+<link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body class="officer-body">
+<main class="console">
+  <header class="console-header">
+    <div>
+      <span id="console-title">Live Call · Loan #LN-48213 · —</span>
+    </div>
+    <span class="pill" id="status-pill">IDLE</span>
+  </header>
+
+  <section class="console-grid">
+    <div class="panel transcript-panel">
+      <h2>Live transcript</h2>
+      <div id="transcript" class="transcript"></div>
+    </div>
+
+    <div class="panel side-panel">
+      <h2>Sentiment</h2>
+      <div class="sentiment-bar"><div id="sentiment-fill" class="sentiment-fill"></div></div>
+      <p id="sentiment-label" class="sentiment-label">No signal yet</p>
+
+      <h2>Ledger snapshot</h2>
+      <dl class="ledger">
+        <dt>Outstanding</dt><dd id="ledger-outstanding">—</dd>
+        <dt>Days overdue</dt><dd id="ledger-overdue">—</dd>
+        <dt>Last paid</dt><dd id="ledger-last-paid">—</dd>
+        <dt>Due date</dt><dd id="ledger-due-date">—</dd>
+      </dl>
+
+      <h2>What Kiran already did</h2>
+      <ul id="action-log" class="action-log"></ul>
+
+      <div class="console-actions">
+        <button id="take-over-btn" class="primary-btn">Take Over Call</button>
+        <button id="approve-btn" class="secondary-btn">Approve Restructuring Plan</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<script src="/static/officer.js"></script>
+</body>
+</html>

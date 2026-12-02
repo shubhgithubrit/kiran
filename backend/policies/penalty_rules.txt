@@ -1,0 +1,15 @@
+Late Payment Penalty Policy
+
+If an EMI is paid within 5 days of the due date, no late payment penalty is charged (grace period).
+
+If an EMI is paid between 6 and 15 days after the due date, a late payment penalty of 2% of the overdue
+EMI amount is charged, with a minimum penalty of INR 50.
+
+If an EMI is paid between 16 and 30 days after the due date, a late payment penalty of 4% of the overdue
+EMI amount is charged, with a minimum penalty of INR 100.
+
+If an EMI remains unpaid for more than 30 days, the account is marked for restructuring review and a
+penalty of 6% of the overdue amount applies, in addition to possible reporting to the credit bureau.
+
+Penalty waivers are not permitted to be committed verbally during a collections call. Any waiver request
+must be escalated to a human collections officer for manual approval.

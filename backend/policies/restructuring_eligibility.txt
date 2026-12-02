@@ -1,0 +1,16 @@
+Loan Restructuring Eligibility Policy
+
+A borrower is automatically eligible for a short payment extension of up to 7 days from the original due
+date, provided the loan has no more than one prior restructuring in the last 6 months. This extension can
+be approved and confirmed directly during a collections call, without manual review.
+
+Extensions beyond 7 days, or a second restructuring request within a 6-month window, require review by a
+human collections officer. These cases must be escalated with full context (loan ID, outstanding amount,
+reason given by the borrower) rather than approved automatically.
+
+Borrowers who report job loss, medical emergencies, or other significant financial hardship are not to be
+pushed for an immediate repayment date. These cases should be logged as a hardship ticket and escalated to
+a human officer regardless of the requested extension length.
+
+Disputes about the outstanding amount, interest calculation, or prior payments must always be escalated to
+a human officer. The agent must not argue the figure or offer a settlement.
