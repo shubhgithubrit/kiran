@@ -1,6 +1,7 @@
 (() => {
   const params = new URLSearchParams(window.location.search);
   const loanId = params.get("loan_id") || "LN-48213";
+  const backendOrigin = (window.KIRAN_CONFIG && window.KIRAN_CONFIG.backendOrigin) || window.location.origin;
 
   const consoleTitle = document.getElementById("console-title");
   const statusPill = document.getElementById("status-pill");
@@ -30,7 +31,7 @@
   }
 
   async function loadLoan() {
-    const res = await fetch(`/api/loans/${loanId}`);
+    const res = await fetch(`${backendOrigin}/api/loans/${loanId}`);
     const loan = await res.json();
     renderLedger(loan);
   }
@@ -96,8 +97,8 @@
   }
 
   function connect() {
-    const protocol = window.location.protocol === "https:" ? "wss" : "ws";
-    const ws = new WebSocket(`${protocol}://${window.location.host}/ws/officer/${loanId}`);
+    const wsOrigin = backendOrigin.replace(/^http/, "ws");
+    const ws = new WebSocket(`${wsOrigin}/ws/officer/${loanId}`);
 
     ws.onmessage = (event) => {
       const payload = JSON.parse(event.data);
@@ -136,13 +137,13 @@
   }
 
   takeOverBtn.addEventListener("click", async () => {
-    await fetch(`/api/loans/${loanId}/take_over`, { method: "POST" });
+    await fetch(`${backendOrigin}/api/loans/${loanId}/take_over`, { method: "POST" });
   });
 
   approveBtn.addEventListener("click", async () => {
     const days = window.prompt("Approve extension of how many days?", "7");
     if (!days) return;
-    await fetch(`/api/loans/${loanId}/approve_restructuring?requested_extension_days=${encodeURIComponent(days)}`, {
+    await fetch(`${backendOrigin}/api/loans/${loanId}/approve_restructuring?requested_extension_days=${encodeURIComponent(days)}`, {
       method: "POST",
     });
   });

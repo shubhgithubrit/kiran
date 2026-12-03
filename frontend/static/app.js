@@ -177,8 +177,9 @@
 
   async function startCall() {
     const loanId = loanIdInput.value.trim() || "LN-48213";
-    const protocol = window.location.protocol === "https:" ? "wss" : "ws";
-    ws = new WebSocket(`${protocol}://${window.location.host}/ws/call/${loanId}`);
+    const backendOrigin = (window.KIRAN_CONFIG && window.KIRAN_CONFIG.backendOrigin) || window.location.origin;
+    const wsOrigin = backendOrigin.replace(/^http/, "ws");
+    ws = new WebSocket(`${wsOrigin}/ws/call/${loanId}`);
     ws.binaryType = "arraybuffer";
 
     ws.onopen = async () => {
